@@ -1,0 +1,72 @@
+{
+  "palette": {
+    "primary": {
+      "main": "#0F6DB4",
+      "dark": "#0D4B8C",
+      "light": "#BFE1F7",
+      "contrastText": "#fff"
+    },
+    "secondary": {
+      "main": "#006435",
+      "light": "#006435",
+      "dark": "#006435",
+      "contrastText": "#fff"
+    },
+    "error": {
+      "main": "#c32525",
+      "light": "#c32525",
+      "dark": "#c32525",
+      "contrastText": "#fff"
+    },
+    "warning": {
+      "main": "#b97a06",
+      "light": "#b97a06",
+      "dark": "#b97a06",
+      "contrastText": "#fff"
+    },
+    "common": {
+      "white": "#fff",
+      "black": "black"
+    },
+    "success": {
+      "main": "#2e7d32",
+      "light": "#4caf50",
+      "dark": "#1b5e20",
+      "contrastText": "#fff"
+    },
+    "info": {
+      "main": "#0288d1",
+      "light": "##03a9f4",
+      "dark": "#01579b",
+      "contrastText": "#fff"
+    },
+    "grey": {
+      "50": "#fafafa",
+      "100": "#e7e6e6",
+      "200": "#EAEAEA",
+      "300": "#D0D0D0",
+      "600": "#888790",
+      "900": "#242325"
+    }
+  },
+  "typography": {
+    "labelFont": "rgba(0, 0, 0, 0.82)",
+    "blacklabelFont": "rgba(0, 0, 0, 0.61)",
+    "inputTitleFont": "rgba(0, 0, 0, 0.54)"
+  },
+  "shape": {
+    "borderRadius": 4
+  },
+  "shadows": [
+    "none",
+    "1px 0px 18px 6px rgba(32, 33, 36, 0.28)",
+    "1px 1px 3px -1px rgb(0 0 0)",
+    "1px 0px 18px 6px rgba(32, 33, 36, 0.28)",
+    "1px 1px 3px -1px rgb(0 0 0)",
+    "1px 0px 18px 6px rgba(32, 33, 36, 0.28)",
+    "1px 1px 3px -1px rgb(0 0 0)"
+  ],
+  "transitions": {
+    "primaryColorHover": "#297DBC"
+  }
+}

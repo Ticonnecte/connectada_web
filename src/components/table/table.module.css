@@ -1,0 +1,42 @@
+.container {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  margin-top: 150px;
+}
+
+.container table {
+  border-collapse: collapse;
+}
+
+.container table th {
+  padding: 10px 20px;
+  text-align: left;
+  border-bottom: 1px solid #aaadbd;
+}
+
+.container table td {
+  padding: 10px 20px 8px 20px;
+  align-items: center;
+  border-bottom: 1px solid #aaadbd;
+}
+
+.container table th {
+  background-color: #3e7bb1;
+}
+
+.container table td {
+  background-color: #eaeaea;
+  color: #9295a7;
+  font-size: 16px;
+}
+
+.container table td svg {
+  justify-content: center;
+  background-color: #3e7bb1;
+  border-radius: 10px;
+  padding: 2px 6px;
+  margin-top: 6px;
+  cursor: pointer;
+}
